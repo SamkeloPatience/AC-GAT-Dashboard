@@ -1,0 +1,52 @@
+{
+ "1.0": {
+  "det_th": 0.6,
+  "persist": 4,
+  "conf_min": 0.4,
+  "pres_th": 0.8,
+  "persist_slow": 24,
+  "unexplained_min": 0.5,
+  "spread_max": 800.0,
+  "max_wait": 12
+ },
+ "0.75": {
+  "det_th": 0.6,
+  "persist": 4,
+  "conf_min": 0.4,
+  "pres_th": 0.6,
+  "persist_slow": 24,
+  "unexplained_min": 0.5,
+  "spread_max": 800.0,
+  "max_wait": 12
+ },
+ "0.5": {
+  "det_th": 0.6,
+  "persist": 4,
+  "conf_min": 0.3,
+  "pres_th": 0.6,
+  "persist_slow": 12,
+  "unexplained_min": 0.5,
+  "spread_max": 800.0,
+  "max_wait": 12
+ },
+ "0.25": {
+  "det_th": 0.6,
+  "persist": 4,
+  "conf_min": 0.2,
+  "pres_th": 0.8,
+  "persist_slow": 24,
+  "unexplained_min": 0.5,
+  "spread_max": 800.0,
+  "max_wait": 12
+ },
+ "0.1": {
+  "det_th": 0.4,
+  "persist": 2,
+  "conf_min": 0.4,
+  "pres_th": 0.6,
+  "persist_slow": 12,
+  "unexplained_min": 0.5,
+  "spread_max": 800.0,
+  "max_wait": 12
+ }
+}

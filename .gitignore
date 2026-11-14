@@ -1,0 +1,75 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+.DS_Store
+
+# Research notebooks and outputs
+*.ipynb
+outputs/
+results/
+
+# Evaluation scripts
+run_spatial_test.py
+test_checkpoint.py
+find_demo_scenarios.py
+compare_demo_scenarios.py
+
+# Exclude all scenarios by default
+dataset/scenarios/*
+
+# Include the 50 demonstration scenarios
+!dataset/scenarios/scenario_00007.npz
+!dataset/scenarios/scenario_00008.npz
+!dataset/scenarios/scenario_00019.npz
+!dataset/scenarios/scenario_00022.npz
+!dataset/scenarios/scenario_00025.npz
+!dataset/scenarios/scenario_00042.npz
+!dataset/scenarios/scenario_00060.npz
+!dataset/scenarios/scenario_00070.npz
+!dataset/scenarios/scenario_00071.npz
+!dataset/scenarios/scenario_00088.npz
+!dataset/scenarios/scenario_00096.npz
+!dataset/scenarios/scenario_00098.npz
+!dataset/scenarios/scenario_00104.npz
+!dataset/scenarios/scenario_00108.npz
+!dataset/scenarios/scenario_00111.npz
+!dataset/scenarios/scenario_00119.npz
+!dataset/scenarios/scenario_00142.npz
+!dataset/scenarios/scenario_00148.npz
+!dataset/scenarios/scenario_00170.npz
+!dataset/scenarios/scenario_00172.npz
+!dataset/scenarios/scenario_00187.npz
+!dataset/scenarios/scenario_00190.npz
+!dataset/scenarios/scenario_00196.npz
+!dataset/scenarios/scenario_00198.npz
+!dataset/scenarios/scenario_00240.npz
+!dataset/scenarios/scenario_00261.npz
+!dataset/scenarios/scenario_00262.npz
+!dataset/scenarios/scenario_00263.npz
+!dataset/scenarios/scenario_00264.npz
+!dataset/scenarios/scenario_00268.npz
+!dataset/scenarios/scenario_00298.npz
+!dataset/scenarios/scenario_00307.npz
+!dataset/scenarios/scenario_00315.npz
+!dataset/scenarios/scenario_00319.npz
+!dataset/scenarios/scenario_00321.npz
+!dataset/scenarios/scenario_00337.npz
+!dataset/scenarios/scenario_00344.npz
+!dataset/scenarios/scenario_00348.npz
+!dataset/scenarios/scenario_00351.npz
+!dataset/scenarios/scenario_00355.npz
+!dataset/scenarios/scenario_00357.npz
+!dataset/scenarios/scenario_00361.npz
+!dataset/scenarios/scenario_00372.npz
+!dataset/scenarios/scenario_00378.npz
+!dataset/scenarios/scenario_00379.npz
+!dataset/scenarios/scenario_00402.npz
+!dataset/scenarios/scenario_00404.npz
+!dataset/scenarios/scenario_00414.npz
+!dataset/scenarios/scenario_00419.npz
+!dataset/scenarios/scenario_00423.npz

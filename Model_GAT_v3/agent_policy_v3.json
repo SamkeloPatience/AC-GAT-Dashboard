@@ -1,0 +1,12 @@
+{
+ "1.0": {
+  "det_th": 0.6,
+  "persist": 2,
+  "conf_min": 0.4,
+  "pres_th": 0.8,
+  "persist_slow": 12,
+  "unexplained_min": 0.5,
+  "spread_max": 800.0,
+  "max_wait": 12
+ }
+}

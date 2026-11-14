@@ -1,0 +1,78 @@
+{
+ "mode": "train",
+ "tag": "small",
+ "started": "2026-09-25 13:08",
+ "cfg": {
+  "hidden": 64,
+  "heads": 4,
+  "gat_layers": 3,
+  "dropout": 0.1,
+  "epochs": 30,
+  "windows_per_epoch": 16000,
+  "val_windows": 3000,
+  "patience": 6,
+  "lr": 0.001
+ },
+ "checkpoint": "gat_agent_small.pt",
+ "best_epoch": 22,
+ "finished": "2026-09-25 14:38",
+ "policy": {
+  "1.0": {
+   "det_th": 0.6,
+   "persist": 4,
+   "conf_min": 0.5,
+   "pres_th": 0.6,
+   "persist_slow": 12,
+   "unexplained_min": 0.5,
+   "spread_max": 800.0,
+   "max_wait": 12
+  },
+  "0.75": {
+   "det_th": 0.6,
+   "persist": 4,
+   "conf_min": 0.3,
+   "pres_th": 0.6,
+   "persist_slow": 24,
+   "unexplained_min": 0.5,
+   "spread_max": 800.0,
+   "max_wait": 12
+  },
+  "0.5": {
+   "det_th": 0.5,
+   "persist": 4,
+   "conf_min": 0.3,
+   "pres_th": 0.8,
+   "persist_slow": 24,
+   "unexplained_min": 0.5,
+   "spread_max": 800.0,
+   "max_wait": 12
+  },
+  "0.25": {
+   "det_th": 0.5,
+   "persist": 4,
+   "conf_min": 0.2,
+   "pres_th": 0.8,
+   "persist_slow": 24,
+   "unexplained_min": 0.5,
+   "spread_max": 800.0,
+   "max_wait": 12
+  },
+  "0.1": {
+   "det_th": 0.3,
+   "persist": 4,
+   "conf_min": 0.2,
+   "pres_th": 0.8,
+   "persist_slow": 24,
+   "unexplained_min": 0.5,
+   "spread_max": 400.0,
+   "max_wait": 12
+  }
+ },
+ "det_thresholds": {
+  "1.0": 0.20999999999999996,
+  "0.75": 0.30999999999999994,
+  "0.5": 0.26999999999999996,
+  "0.25": 0.35999999999999993,
+  "0.1": 0.57
+ }
+}

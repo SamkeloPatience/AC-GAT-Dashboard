@@ -1,0 +1,119 @@
+[
+  {
+    "t": 139,
+    "kind": "DISPATCH",
+    "path": "slow",
+    "pipe": 298,
+    "radius": 355.3677978515625,
+    "conf": 0.6208097948640177,
+    "area": "C"
+  },
+  {
+    "t": 347,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 6,
+    "radius": 113.7489013671875,
+    "conf": 0.8773518878312823,
+    "area": "C"
+  },
+  {
+    "t": 1447,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 223,
+    "radius": 377.7637023925781,
+    "conf": 0.5054928057546959,
+    "area": "A"
+  },
+  {
+    "t": 2323,
+    "kind": "DISPATCH",
+    "path": "fast_abstain",
+    "pipe": 63,
+    "radius": 821.4028930664062,
+    "conf": 0.3198134286439814,
+    "area": "A"
+  },
+  {
+    "t": 4619,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 0,
+    "radius": 395.32049560546875,
+    "conf": 0.6222173124781225,
+    "area": "A"
+  },
+  {
+    "t": 8003,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 210,
+    "radius": 464.5903015136719,
+    "conf": 0.4143428942353486,
+    "area": "A"
+  },
+  {
+    "t": 8843,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 90,
+    "radius": 365.85260009765625,
+    "conf": 0.6954529412062133,
+    "area": "A"
+  },
+  {
+    "t": 10471,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 138,
+    "radius": 500.1158142089844,
+    "conf": 0.409623089109913,
+    "area": "A"
+  },
+  {
+    "t": 10519,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 359,
+    "radius": 453.7254943847656,
+    "conf": 0.6892577515463983,
+    "area": "A"
+  },
+  {
+    "t": 13259,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 226,
+    "radius": 566.162109375,
+    "conf": 0.5857446145221042,
+    "area": "A"
+  },
+  {
+    "t": 13831,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 97,
+    "radius": 411.45159912109375,
+    "conf": 0.570758349127022,
+    "area": "A"
+  },
+  {
+    "t": 18291,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 74,
+    "radius": 271.9707946777344,
+    "conf": 0.8203283181172426,
+    "area": "B"
+  },
+  {
+    "t": 23515,
+    "kind": "DISPATCH",
+    "path": "fast",
+    "pipe": 178,
+    "radius": 364.139892578125,
+    "conf": 0.6809316892914344,
+    "area": "A"
+  }
+]
